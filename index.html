@@ -1,0 +1,766 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare Plus | Medical Management System(shu)</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+   
+  
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="d-inline-flex align-items-center justify-content-center rounded-circle" style="width:38px;height:38px;background:rgba(13,110,253,.12);">
+          <i class="fas fa-heartbeat text-primary"></i>
+        </span>
+        MediCare Plus
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experts">Experts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#medicine">Medicine</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary mt-2 mt-lg-0" href="#appointment">
+              Book Appointment
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="hero-badges d-flex flex-wrap gap-2 mb-3">
+            <span class="badge"><i class="fa-solid fa-shield-halved me-2"></i>Trusted Care</span>
+            <span class="badge"><i class="fa-solid fa-clock me-2"></i>Fast Booking</span>
+            <span class="badge"><i class="fa-solid fa-user-doctor me-2"></i>Expert Team</span>
+          </div>
+
+          <h1 class="display-5 mb-3">Comprehensive Healthcare Solutions for Your Family</h1>
+          <p class="mb-4">
+            A modern medical platform for appointments, doctors, services, and online medicine ordering. Simple, fast, and patient-friendly.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#appointment" class="btn btn-primary btn-lg">
+              Book Appointment
+            </a>
+            <a href="#services" class="btn btn-outline-primary btn-lg">
+              Explore Services
+            </a>
+          </div>
+
+          <div class="trust-strip mt-4">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="trust-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <div class="fw-bold">Quality</div>
+                    <div class="meta small">Patient-first approach</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="trust-item">
+                  <i class="fa-solid fa-stethoscope"></i>
+                  <div>
+                    <div class="fw-bold">Expertise</div>
+                    <div class="meta small">Specialist doctors</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="trust-item">
+                  <i class="fa-solid fa-headset"></i>
+                  <div>
+                    <div class="fw-bold">Support</div>
+                    <div class="meta small">Help when you need</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-card">
+            <h5 class="fw-bold mb-3 text-primary">Emergency Contact</h5>
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex gap-3">
+                <i class="fas fa-phone-alt text-primary mt-1"></i>
+                <div>
+                  <div class="fw-bold">24/7 Helpline</div>
+                  <div class="meta">1-800-MED-CARE</div>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <i class="fas fa-clock text-primary mt-1"></i>
+                <div>
+                  <div class="fw-bold">Hours</div>
+                  <div class="meta">Mon–Sun: 8:00 AM – 10:00 PM</div>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                <div>
+                  <div class="fw-bold">Location</div>
+                  <div class="meta">123 Medical Street, Health City</div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4"/>
+
+            <div class="d-grid gap-2">
+              <a href="#appointment" class="btn btn-primary">
+                <i class="fa-solid fa-calendar-check me-2"></i> Book Now
+              </a>
+              <a href="#contact" class="btn btn-outline-secondary">
+                <i class="fa-solid fa-message me-2"></i> Send Message
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>About Us</h2>
+        <p>Providing quality healthcare since 2005 with modern facilities and trusted doctors.</p>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="panel">
+            <h3 class="fw-bold mb-3">Mission & Vision</h3>
+            <p class="meta mb-3">
+              Our mission is to deliver exceptional healthcare with compassion, innovation, and excellence, making quality care accessible.
+            </p>
+            <p class="meta mb-4">
+              Our vision is to be a leading healthcare provider recognized for outstanding patient care and medical excellence.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="d-flex gap-3">
+                  <i class="fas fa-user-md fa-lg text-primary mt-1"></i>
+                  <div>
+                    <div class="fw-bold">Expert Doctors</div>
+                    <div class="meta small">Board-certified physicians</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex gap-3">
+                  <i class="fas fa-hospital fa-lg text-primary mt-1"></i>
+                  <div>
+                    <div class="fw-bold">Modern Facilities</div>
+                    <div class="meta small">Advanced equipment</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex gap-3">
+                  <i class="fas fa-award fa-lg text-primary mt-1"></i>
+                  <div>
+                    <div class="fw-bold">Certified Quality</div>
+                    <div class="meta small">Accreditation ready</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex gap-3">
+                  <i class="fas fa-clock fa-lg text-primary mt-1"></i>
+                  <div>
+                    <div class="fw-bold">24/7 Support</div>
+                    <div class="meta small">Emergency services</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <img class="img-fluid rounded-4 shadow"
+               src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1350&q=80"
+               alt="Medical Team" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experts -->
+  <section id="experts">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Medical Experts</h2>
+        <p>Meet our team of experienced professionals dedicated to your health.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Expert 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Dr. Sarah Johnson">
+            <div class="card-body text-center">
+              <h5 class="fw-bold mb-1">Dr. Sarah Johnson</h5>
+              <div class="meta mb-3">Cardiologist</div>
+              <p class="meta small mb-3">15+ years experience in cardiovascular diseases.</p>
+              <div class="d-flex justify-content-center gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Expert 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Dr. Michael Chen">
+            <div class="card-body text-center">
+              <h5 class="fw-bold mb-1">Dr. Michael Chen</h5>
+              <div class="meta mb-3">Neurologist</div>
+              <p class="meta small mb-3">Specialist in neurological disorders. Fellowship trained.</p>
+              <div class="d-flex justify-content-center gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Expert 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1594824434340-7e7dfc37cabb?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Dr. Maria Rodriguez">
+            <div class="card-body text-center">
+              <h5 class="fw-bold mb-1">Dr. Maria Rodriguez</h5>
+              <div class="meta mb-3">Pediatrician</div>
+              <p class="meta small mb-3">Specialized in child healthcare with 12 years experience.</p>
+              <div class="d-flex justify-content-center gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Expert 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Dr. Robert Williams">
+            <div class="card-body text-center">
+              <h5 class="fw-bold mb-1">Dr. Robert Williams</h5>
+              <div class="meta mb-3">Orthopedic Surgeon</div>
+              <p class="meta small mb-3">Expert in joint replacement and sports injuries.</p>
+              <div class="d-flex justify-content-center gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-secondary"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Services</h2>
+        <p>Comprehensive medical services tailored for your needs.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <div class="card-body text-center p-4">
+              <div class="icon-pill"><i class="fas fa-heartbeat fa-xl"></i></div>
+              <h5 class="fw-bold">Cardiology</h5>
+              <p class="meta">Full cardiovascular care including diagnostics and rehabilitation.</p>
+              <a href="cardiology.html" class="btn btn-outline-primary" target="_blank" rel="noopener">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <div class="card-body text-center p-4">
+              <div class="icon-pill"><i class="fas fa-brain fa-xl"></i></div>
+              <h5 class="fw-bold">Neurology</h5>
+              <p class="meta">Diagnosis and treatment for brain, spinal cord, and nerve disorders.</p>
+              <a href="neurology.html" class="btn btn-outline-primary" target="_blank" rel="noopener">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <div class="icon-pill"><i class="fas fa-baby fa-xl"></i></div>
+            <div class="card-body text-center p-4">
+              <h5 class="fw-bold">Pediatrics</h5>
+              <p class="meta">Complete care for infants, children, and adolescents.</p>
+              <a href="pediatrics.html" class="btn btn-outline-primary" target="_blank" rel="noopener">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <div class="card-body text-center p-4">
+              <div class="icon-pill"><i class="fas fa-x-ray fa-xl"></i></div>
+              <h5 class="fw-bold">Radiology</h5>
+              <p class="meta">Modern imaging including MRI, CT scan, ultrasound, and X-ray.</p>
+              <a href="radiology.html" class="btn btn-outline-primary" target="_blank" rel="noopener">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <div class="card-body text-center p-4">
+              <div class="icon-pill"><i class="fas fa-tooth fa-xl"></i></div>
+              <h5 class="fw-bold">Dentistry</h5>
+              <p class="meta">Preventive, restorative, and cosmetic dental treatment.</p>
+              <a href="dentistry.html" class="btn btn-outline-primary" target="_blank" rel="noopener">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <div class="card-body text-center p-4">
+              <div class="icon-pill"><i class="fas fa-prescription-bottle-medical fa-xl"></i></div>
+              <h5 class="fw-bold">Pharmacy</h5>
+              <p class="meta">In-house pharmacy with prescriptions, OTC medicines, and counseling.</p>
+              <a href="pharmacy.html" class="btn btn-outline-primary" target="_blank" rel="noopener">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment">
+    <div class="container">
+      <div class="section-head">
+        <h2>Book an Appointment</h2>
+        <p>Schedule your visit with our medical experts in a few steps.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="panel">
+            <form id="appointmentForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="fullName">Full Name *</label>
+                  <input type="text" class="form-control" id="fullName" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email Address *</label>
+                  <input type="email" class="form-control" id="email" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="phone">Phone Number *</label>
+                  <input type="tel" class="form-control" id="phone" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="department">Department *</label>
+                  <select class="form-select" id="department" required>
+                    <option value="">Select Department</option>
+                    <option value="cardiology">Cardiology</option>
+                    <option value="neurology">Neurology</option>
+                    <option value="pediatrics">Pediatrics</option>
+                    <option value="orthopedics">Orthopedics</option>
+                    <option value="dentistry">Dentistry</option>
+                    <option value="general">General Medicine</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="doctor">Preferred Doctor</label>
+                  <select class="form-select" id="doctor">
+                    <option value="">Any Available Doctor</option>
+                    <option value="dr_sarah">Dr. Sarah Johnson</option>
+                    <option value="dr_michael">Dr. Michael Chen</option>
+                    <option value="dr_maria">Dr. Maria Rodriguez</option>
+                    <option value="dr_robert">Dr. Robert Williams</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="date">Preferred Date *</label>
+                  <input type="date" class="form-control" id="date" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Additional Information</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Describe symptoms or concerns..."></textarea>
+                </div>
+
+                <div class="col-12 d-flex flex-column flex-md-row gap-2 justify-content-md-end pt-2">
+                  <button type="reset" class="btn btn-outline-secondary">Clear</button>
+                  <button type="submit" class="btn btn-primary btn-lg px-4">
+                    <i class="fa-solid fa-calendar-check me-2"></i> Book Appointment
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="text-center meta small mt-3">
+            By submitting, you agree to be contacted to confirm your appointment.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-head">
+        <h2>Latest from Our Blog</h2>
+        <p>Health tips, news, and medical insights for everyday life.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Heart Health">
+            <div class="card-body">
+              <span class="badge text-bg-primary mb-2">Cardiology</span>
+              <h5 class="fw-bold">10 Tips for a Healthy Heart</h5>
+              <p class="meta">Simple lifestyle changes that improve cardiovascular health and reduce risk.</p>
+              <a href="#" class="btn btn-link px-0 text-decoration-none">
+                Read More <i class="fas fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0">
+              <small class="meta"><i class="far fa-calendar me-1"></i> May 15, 2023</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Mental Health">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Mental Health</span>
+              <h5 class="fw-bold">Managing Stress in Modern Life</h5>
+              <p class="meta">Practical strategies to cope with stress and maintain mental wellbeing.</p>
+              <a href="#" class="btn btn-link px-0 text-decoration-none">
+                Read More <i class="fas fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0">
+              <small class="meta"><i class="far fa-calendar me-1"></i> April 28, 2023</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card hover-lift h-100">
+            <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Nutrition">
+            <div class="card-body">
+              <span class="badge text-bg-warning mb-2">Nutrition</span>
+              <h5 class="fw-bold">The Mediterranean Diet Explained</h5>
+              <p class="meta">Benefits of the Mediterranean diet and how to apply it in daily meals.</p>
+              <a href="#" class="btn btn-link px-0 text-decoration-none">
+                Read More <i class="fas fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0">
+              <small class="meta"><i class="far fa-calendar me-1"></i> March 12, 2023</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Medicine -->
+  <section id="medicine">
+    <div class="container">
+      <div class="section-head">
+        <h2>Buy Medicine Online</h2>
+        <p>Search and browse prescription and over-the-counter medications.</p>
+      </div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-12">
+          <div class="input-group input-group-lg">
+            <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="text" class="form-control" placeholder="Search for medicines..." id="medicineSearch">
+            <button class="btn btn-primary" type="button">Search</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=300&q=80" class="medicine-img" alt="Atorvastatin">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Atorvastatin 20mg</h6>
+              <div class="meta small mb-3">Cholesterol lowering medication</div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="price">$12.99</span>
+                  <span class="meta small text-decoration-line-through ms-2">$15.99</span>
+                </div>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=300&q=80" class="medicine-img" alt="Metformin">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Metformin 500mg</h6>
+              <div class="meta small mb-3">Diabetes medication</div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="price">$8.49</span>
+                  <span class="meta small text-decoration-line-through ms-2">$10.99</span>
+                </div>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=300&q=80" class="medicine-img" alt="Levothyroxine">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Levothyroxine 50mcg</h6>
+              <div class="meta small mb-3">Thyroid hormone replacement</div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div><span class="price">$9.99</span></div>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=300&q=80" class="medicine-img" alt="Lisinopril">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Lisinopril 10mg</h6>
+              <div class="meta small mb-3">Blood pressure medication</div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="price">$7.99</span>
+                  <span class="meta small text-decoration-line-through ms-2">$9.99</span>
+                </div>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="medicines.html" class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+    View All Medicines
+  </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Contact Us</h2>
+        <p>Get in touch with our healthcare team for support and queries.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="panel h-100">
+            <h5 class="fw-bold mb-3">Contact Information</h5>
+
+            <div class="d-flex gap-3 mb-3">
+              <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+              <div>
+                <div class="fw-bold">Address</div>
+                <div class="meta">123 Medical Street, Health City, HC 12345</div>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-3">
+              <i class="fas fa-phone-alt text-primary mt-1"></i>
+              <div>
+                <div class="fw-bold">Phone</div>
+                <div class="meta">1-800-MED-CARE</div>
+                <div class="meta">Emergency: 1-800-EMER-GNC</div>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-3">
+              <i class="fas fa-envelope text-primary mt-1"></i>
+              <div>
+                <div class="fw-bold">Email</div>
+                <div class="meta">info@medicareplus.com</div>
+                <div class="meta">appointments@medicareplus.com</div>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3">
+              <i class="fas fa-clock text-primary mt-1"></i>
+              <div>
+                <div class="fw-bold">Hours</div>
+                <div class="meta">Mon–Fri: 8:00 AM – 10:00 PM</div>
+                <div class="meta">Sat–Sun: 9:00 AM – 8:00 PM</div>
+                <div class="meta">Emergency: 24/7</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="panel">
+            <h5 class="fw-bold mb-3">Send us a Message</h5>
+
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="contactName">Your Name *</label>
+                  <input class="form-control" type="text" id="contactName" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="contactEmail">Your Email *</label>
+                  <input class="form-control" type="email" id="contactEmail" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contactSubject">Subject *</label>
+                  <input class="form-control" type="text" id="contactSubject" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contactMessage">Your Message *</label>
+                  <textarea class="form-control" id="contactMessage" rows="5" required></textarea>
+                </div>
+                <div class="col-12 d-flex justify-content-end">
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    <i class="fa-solid fa-paper-plane me-2"></i> Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h4 class="fw-bold mb-2"><i class="fas fa-heartbeat me-2"></i> MediCare Plus</h4>
+          <p class="mb-3" style="color:rgba(255,255,255,.72);">
+            Providing quality healthcare services with compassion and excellence since 2005.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><a href="#home" class="footer-link">Home</a></li>
+            <li class="mb-2"><a href="#about" class="footer-link">About</a></li>
+            <li class="mb-2"><a href="#services" class="footer-link">Services</a></li>
+            <li class="mb-2"><a href="#blog" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h6 class="fw-bold">Services</h6>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><a href="#services" class="footer-link">Cardiology</a></li>
+            <li class="mb-2"><a href="#services" class="footer-link">Neurology</a></li>
+            <li class="mb-2"><a href="#services" class="footer-link">Pediatrics</a></li>
+            <li class="mb-2"><a href="#services" class="footer-link">Pharmacy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h6 class="fw-bold">Newsletter</h6>
+          <p class="mt-3" style="color:rgba(255,255,255,.72);">Subscribe for health tips and updates.</p>
+          <div class="input-group mt-2">
+            <input type="email" class="form-control" placeholder="Your email address" />
+            <button class="btn btn-primary" type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4" style="border-color: rgba(255,255,255,.16);" />
+
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <small style="color:rgba(255,255,255,.72);">© 2026 MediCare Plus. All rights reserved. Build this project shuvo halder</small>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a href="#" class="footer-link me-3">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="btn btn-primary to-top" id="toTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

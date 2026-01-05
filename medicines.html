@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Medicines | MediCare Plus</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Main Theme -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="d-inline-flex align-items-center justify-content-center rounded-circle"
+              style="width:38px;height:38px;background:rgba(13,110,253,.12);">
+          <i class="fas fa-heartbeat text-primary"></i>
+        </span>
+        MediCare Plus
+      </a>
+
+      <div class="ms-auto d-flex gap-2">
+        <a href="index.html#medicine" class="btn btn-outline-primary">Back</a>
+        <a href="pharmacy.html" class="btn btn-primary">Pharmacy Info</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="py-5"
+          style="background:
+            radial-gradient(1000px 400px at 90% 10%, rgba(13,110,253,.18), transparent 60%),
+            linear-gradient(180deg, #ffffff 0%, #f6f8fb 70%);">
+    <div class="container">
+      <h1 class="fw-bold mb-2">All Medicines</h1>
+      <p class="meta mb-0">
+        Browse prescription and over-the-counter medicines.
+      </p>
+    </div>
+  </header>
+
+  <!-- Medicine Store -->
+  <main class="py-5">
+    <div class="container">
+
+      <!-- Search -->
+      <div class="row mb-4">
+        <div class="col-lg-8 mx-auto">
+          <div class="input-group input-group-lg">
+            <span class="input-group-text bg-white">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+            <input type="text" id="storeSearch" class="form-control"
+                   placeholder="Search medicine name...">
+          </div>
+        </div>
+      </div>
+
+      <!-- Medicine Grid -->
+      <div class="row g-4" id="medicineGrid">
+
+        <!-- Medicine Item -->
+        <div class="col-md-6 col-lg-3 medicine-item">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=300&q=80"
+                 class="medicine-img" alt="Atorvastatin">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Atorvastatin 20mg</h6>
+              <div class="meta small mb-2">Cholesterol</div>
+              <div class="d-flex justify-content-between">
+                <span class="price">$12.99</span>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 medicine-item">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=300&q=80"
+                 class="medicine-img" alt="Paracetamol">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Paracetamol 500mg</h6>
+              <div class="meta small mb-2">Pain & Fever</div>
+              <div class="d-flex justify-content-between">
+                <span class="price">$2.99</span>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 medicine-item">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=300&q=80"
+                 class="medicine-img" alt="Amoxicillin">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Amoxicillin 500mg</h6>
+              <div class="meta small mb-2">Antibiotic</div>
+              <div class="d-flex justify-content-between">
+                <span class="price">$6.49</span>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 medicine-item">
+          <div class="card hover-lift h-100 medicine-card">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=300&q=80"
+                 class="medicine-img" alt="Cetirizine">
+            <div class="card-body">
+              <h6 class="fw-bold mb-1">Cetirizine 10mg</h6>
+              <div class="meta small mb-2">Allergy</div>
+              <div class="d-flex justify-content-between">
+                <span class="price">$3.49</span>
+                <button class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer style="background:#0b1220;color:rgba(255,255,255,.86);padding:26px 0;">
+    <div class="container d-flex justify-content-between align-items-center">
+      <small>© 2026 MediCare Plus. All rights reserved.</small>
+      <a href="index.html" class="text-white text-decoration-none">Home</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    document.getElementById("storeSearch").addEventListener("keyup", function(){
+      const term = this.value.toLowerCase();
+      document.querySelectorAll(".medicine-item").forEach(item => {
+        item.style.display = item.innerText.toLowerCase().includes(term) ? "" : "none";
+      });
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
